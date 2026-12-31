@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "host_id": "test-host",
+  "scanned_at_ts": 0,
+  "scan_ok": true,
+  "tracker": {"status": "ok"},
+  "system": {"os_name": "Synthetic OS", "arch": "test"},
+  "findings": [
+    {
+      "kind": "config",
+      "check": "retention",
+      "severity": "MEDIUM",
+      "summary": "Synthetic retention setting requires review",
+      "recommendation": "Review the local policy",
+      "fix_available": false
+    }
+  ]
+}

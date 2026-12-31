@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>VedaX Cloud · Community</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <a href="#content" class="skip">跳至内容</a>
+  <div id="root"><p class="startup" role="status">正在连接本机控制台…</p></div>
+  <p id="notice" hidden role="status"></p>
+  <dialog id="decision" aria-labelledby="question">
+    <form method="dialog">
+      <h2 id="question"></h2><p id="impact"></p>
+      <div class="buttons"><button value="cancel" autofocus>取消</button><button class="primary" id="confirm" value="yes"></button></div>
+    </form>
+  </dialog>
+  <noscript>控制台需启用 JavaScript。</noscript>
+</body>
+</html>
