@@ -37,4 +37,12 @@ python -I -B -S tools/build.py
 - [安全说明](SECURITY.md) 与 [贡献指南](CONTRIBUTING.md) 说明安全假设和评审要求。
 - [第三方归属](THIRD_PARTY_NOTICES.md) 列出可选依赖与其许可。
 
-**授权状态**　当前为本地评审候选。项目许可证尚未确定，暂不对外发布或授予再分发许可。
+## 源码与许可
+
+VedaX Cloud Community 采用 [GNU Affero 通用公共许可证第 3 版](LICENSE)，仅限第 3 版（`AGPL-3.0-only`）。在适用法律允许的范围内，本软件不提供担保。第三方组件保留各自的[许可证和归属声明](THIRD_PARTY_NOTICES.md)。
+
+- [完整源码与构建脚本](https://github.com/Evil-Freedom/vedax-cloud-community) 在仓库中提供。`v1.0.0-community-rc.1` 是许可文件加入前的验收快照。本授权也涵盖该快照中的项目原创内容。请使用包含 `LICENSE` 的版本进行分发。
+- 你可以自建或提供商业服务。修改程序后，如果用户通过网络与修改版交互，请按许可证第 13 条，在显著位置向所有这些用户提供免费获取该版本对应源码的途径。只链接未包含修改的上游仓库无法满足这一要求。
+- 提供源码时请包含实际使用的修改和必要的构建、安装脚本。请勿上传实例密钥、运行数据库或用户记录。
+
+Copyright © 2026 VedaX Cloud Community contributors

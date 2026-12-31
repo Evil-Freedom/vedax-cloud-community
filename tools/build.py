@@ -19,7 +19,7 @@ vedax_notify vedax_ops_decision vedax_ops_exposure vedax_ops_findings vedax_ops_
 vedax_security vedax_security_api vedax_sqlite vedax_state
 """.split()
 WEB = 'index.html app.js shared.js ops.mjs parts.js style.css trace54.js'.split()
-EXTRAS = """.env.example README.md SECURITY.md CONTRIBUTING.md THIRD_PARTY_NOTICES.md
+EXTRAS = """.env.example LICENSE README.md SECURITY.md CONTRIBUTING.md THIRD_PARTY_NOTICES.md
 docs/DEPLOYMENT.md docs/ARCHITECTURE.md docs/OPERATIONS.md examples/report.json
 requirements-agent.txt requirements-agent-win.lock""".split()
 
